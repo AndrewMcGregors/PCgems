@@ -85,7 +85,7 @@ preview because there are some tests to run and bugs to fix.
 After the testing phase is over, the full code will be available 
 for compilation.<br>
 	PCgems is very easy to compile; I wrote the code using
-Microsoft Notepad and compiled it with a nuven MinGW C compiler. I think people 
+Microsoft Notepad and compiled it with a nuwen MinGW C compiler. I think people 
 already know Microsoft Notepad, so I won't explain where to find it; the
 nuwen MinGW Distro can be found at https://nuwen.net.
 I used the 19.0 Distro (13.2.0 GNU compiler) for the 64 bit
