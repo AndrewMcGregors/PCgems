@@ -1,8 +1,8 @@
 #	PCgems
 <p>
 <br>
-        PCgems is an emulator of little hardware gems from the 80s 
-and 90s based on SWEET.<br>
+        PCgems is an emulator and a virtual museum of little hardware 
+and software gems from the 80s and 90s based on SWEET.<br>
 	PCgems has a friendly and easy to use interface, supports more
 than 300 preconfigured models of IBM and compatible machines and 
 adds a lot of picture and info about the emulated hardware.<br>
