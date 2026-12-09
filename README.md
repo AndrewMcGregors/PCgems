@@ -73,6 +73,34 @@ left; there you can find more options to pause the emulator (hand
 icon), reset the emulator (flash icon), insert/remove floppy
 (floppy icon), ecc...<br>
 <br>
+</p>
+<br>
+<p>
+	COMPILATION
+<br><br>
+	The source code isn't available yet because I'm trying 
+to clean it up and remove old and experimental parts to make it 
+more readable for anyone who wants to use it; PCgems is also in 
+preview because there are some tests to run and bugs to fix. 
+After the testing phase is over, the full code will be available 
+for compilation.<br>
+	PCgems is very easy to compile; I wrote the code using
+Microsoft Notepad and a nuven MinGW C compiler. I think people 
+already know Microsoft Notepad, so I won't explain where to find it; the
+nuwen MinGW Distro can be found at https://nuwen.net.
+I used the 19.0 Distro (13.2.0 GNU compiler) for the 64 bit
+release and at the moment it is still available on the website; for the
+32 bit compiler I used the 14.1 Distro (6.3.0 GNU compiler) which is 
+no longer available since it's quite old; I still think it's possible 
+to contact the site authors and ask them for the Distro.<br>
+	Once downloaded and installed the package, it is possible
+to compile the souce code. In the /src folder, the batch files
+are available, eventually editing the path where the MinGW C 
+compiler is located.
+<br>
+</p>
+<br>
+<p>
 	PCgems works fine under Windows XP, Vista... Windows 11. 
 	<br>
         I hope you enjoy it.
