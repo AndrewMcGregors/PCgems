@@ -94,7 +94,7 @@ release and at the moment it is still available on the website; for the
 no longer available since it's quite old; I still think it's possible 
 to contact the site authors and ask them for the Distro.<br>
 	Once downloaded and installed the package, it is possible
-to compile the souce code. In the /src folder, the batch files
+to compile the source code. In the /src folder, the batch files
 are available, eventually editing the path where the MinGW C 
 compiler is located.
 <br>
