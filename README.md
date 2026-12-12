@@ -36,7 +36,7 @@ merging existing folder (Ex: C:\Apps\PCgems\floppy);<br>
 	- Download (optionally) from the /Packages repository the PCgems 
 Small Cassette Pack and unpack it in the PCgems folder, eventually 
 merging existing folder (Ex: C:\Apps\PCgems\cassette);<br>
-    - Put roms in the /roms folder;<br>
+    - Put roms (.bin, .vid, ...) in the /roms folder;<br>
 	- Put cdrom images (.cue, .iso) in the /cd folder;<br>
 	- Put floppy disc images (.img) in the /floppy folder;<br>
 	- Put cassette images (.wav, .pzx) in the /cassette folder;<br>
