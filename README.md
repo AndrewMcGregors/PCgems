@@ -77,7 +77,6 @@ icon), reset the emulator (flash icon), insert/remove floppy
 <p><img src="PCgems3.jpg">
 <br><br>
 </p>
-
 <p>
 	COMPILATION
 <br><br>
