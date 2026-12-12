@@ -43,7 +43,7 @@ merging existing folder (Ex: C:\Apps\PCgems\cassette);<br>
 	- Put your photos (.bmp 4:3) in the /photo folder;<br>
 <br><br>
 </p>
-<br><br>
+<br>
 <p><img src="PCgems2.jpg">
 <br><br>
 </p>
@@ -74,7 +74,11 @@ icon), reset the emulator (flash icon), insert/remove floppy
 (floppy icon), ecc...<br>
 <br>
 </p>
-<br>
+<br><br>
+<p><img src="PCgems3.jpg">
+<br><br>
+</p>
+
 <p>
 	COMPILATION
 <br><br>
