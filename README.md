@@ -17,11 +17,10 @@ hardware and look them inside the emulator together with the machine.<br>
 	Available in six languages.
 <br><br>
 </p>
-<br><br>
+<br>
 <p><img src="PCgems1.jpg">
 <br><br>
 </p>
-
 <p>
 
 	INSTALLATION
@@ -74,7 +73,7 @@ icon), reset the emulator (flash icon), insert/remove floppy
 (floppy icon), ecc...<br>
 <br>
 </p>
-<br><br>
+<br>
 <p><img src="PCgems3.jpg">
 <br><br>
 </p>
