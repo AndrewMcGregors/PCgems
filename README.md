@@ -41,6 +41,9 @@ merging existing folder (Ex: C:\Apps\PCgems\cassette);<br>
 	- Put floppy disc images (.img) in the /floppy folder;<br>
 	- Put cassette images (.wav, .pzx) in the /cassette folder;<br>
 	- Put photos (.bmp 4:3) in the /photo folder;<br>
+<br>
+NOTE: For security reasons, please download PCgems Packs exclusively from my GitHub
+/Packages repository. Do not use packages found elsewhere on the web.
 <br><br>
 </p>
 <br>
