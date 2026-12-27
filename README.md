@@ -81,6 +81,28 @@ icon), reset the emulator (flash icon), insert/remove floppy
 <p><img src="PCgems3.jpg">
 <br><br>
 </p>
+
+<br>
+<p>
+	UTILIZATION
+<br><br>
+	PCgems is designed to be easy to use. <br>
+All models come preconfigured and equipped with a partitioned and formatted
+hard drive so you can start installing your operating system right away. <br>
+However, if you are using an emulator for the first time, you may find it 
+difficult to understand how it works or where the controls are located in 
+the PCgems interface. <br>
+	In that case, you can check out a brief tutorial in my 
+GitHub /PCgems-tutorial repository 
+where it is explained how to use PCgems to install an operating 
+system on a Socket 7 machine in 40 simple steps.
+</p>
+
+<br><br>
+<p><img src="PCgems4.jpg">
+<br><br>
+</p>
+
 <p>
 	COMPILATION
 <br><br>
